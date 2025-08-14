@@ -1,0 +1,7 @@
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\bin\Debug\Library Manager.exe.config
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\bin\Debug\Library Manager.exe
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\bin\Debug\Library Manager.pdb
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\obj\Debug\Library Manager.csproj.AssemblyReference.cache
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\obj\Debug\Library Manager.csproj.CoreCompileInputs.cache
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\obj\Debug\Library Manager.exe
+C:\Users\hp15-DW\Desktop\جامعة\نور\اساسيات برمجة للاعمال\اساسيات برمجة 2\Library Manager\obj\Debug\Library Manager.pdb
